@@ -1,10 +1,11 @@
 ---
 title: "Welcome to My Data Science Portfolio"
 ---
-
-# Hello! I'm [Your Name] 👋
+[Home](index.md) | [About](about.md) | [Blog](blog.md)
+# Hello! I'm Trent 👋
 
 Welcome to my data science portfolio! This site shows my journey learning data science and analytics. Here you'll find projects that demonstrate what I've learned and discovered.
+
 
 ## 🎓 About This Portfolio
 

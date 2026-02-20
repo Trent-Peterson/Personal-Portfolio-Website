@@ -1,6 +1,7 @@
 ---
 title: "About Me"
 ---
+![Headshot of Trent Peterson, statistics and data science student at BYU](/Trent.jpg)
 
 ## Background
 
