@@ -3,6 +3,7 @@ title: "About Me"
 ---
 ![Headshot of Trent Peterson, statistics and data science student at BYU](/Trent.jpg)
 
+[Home](index.md) 
 ## Background
 
 I am currently pursuing a degree in Statistics: Data Science at Brigham Young University, where I have built and am building a strong foundation in statistics, and programming. My interest in data science comes from my desire to know the truth and to help others know that as well. I enjoy using data to uncover patterns and support informed decision-making.

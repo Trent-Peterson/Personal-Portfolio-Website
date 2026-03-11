@@ -1,7 +1,7 @@
 ---
 title: "Welcome to My Data Science Portfolio"
 ---
-[Home](index.md) | [About](about.md) | [Blog](blog.md)
+[Home](index.md) | [About](about.md) | [Cleaning Messy Data Blog](cleaning_blog.md) | [DnD Monsters Blog](DND_Monsters_Blog)
 # Hello! I'm Trent 👋
 
 Welcome to my data science portfolio! This site shows my journey learning data science and analytics. Here you'll find projects that demonstrate what I've learned and discovered.

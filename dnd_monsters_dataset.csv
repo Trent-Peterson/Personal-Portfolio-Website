@@ -1,0 +1,335 @@
+name,challenge_rating,hit_points,strength,dexterity,constitution,intelligence,wisdom,charisma,size,type
+Aboleth,10.0,135,21,9,15,18,15,18,Large,aberration
+Acolyte,0.25,9,10,10,10,10,14,11,Medium,humanoid
+Adult Black Dragon,14.0,195,23,14,21,14,13,17,Huge,dragon
+Adult Blue Dragon,16.0,225,25,10,23,16,15,19,Huge,dragon
+Adult Brass Dragon,13.0,172,23,10,21,14,13,17,Huge,dragon
+Adult Bronze Dragon,15.0,212,25,10,23,16,15,19,Huge,dragon
+Adult Copper Dragon,14.0,184,23,12,21,18,15,17,Huge,dragon
+Adult Gold Dragon,17.0,256,27,14,25,16,15,24,Huge,dragon
+Adult Green Dragon,15.0,207,23,12,21,18,15,17,Huge,dragon
+Adult Red Dragon,17.0,256,27,10,25,16,13,21,Huge,dragon
+Adult Silver Dragon,16.0,243,27,10,25,16,13,21,Huge,dragon
+Adult White Dragon,13.0,200,22,10,22,8,12,12,Huge,dragon
+Air Elemental,5.0,90,14,20,14,6,10,6,Large,elemental
+Ancient Black Dragon,21.0,367,27,14,25,16,15,19,Gargantuan,dragon
+Ancient Blue Dragon,23.0,481,29,10,27,18,17,21,Gargantuan,dragon
+Ancient Brass Dragon,20.0,297,27,10,25,16,15,19,Gargantuan,dragon
+Ancient Bronze Dragon,22.0,444,29,10,27,18,17,21,Gargantuan,dragon
+Ancient Copper Dragon,21.0,350,27,12,25,20,17,19,Gargantuan,dragon
+Ancient Gold Dragon,24.0,546,30,14,29,18,17,28,Gargantuan,dragon
+Ancient Green Dragon,22.0,385,27,12,25,20,17,19,Gargantuan,dragon
+Ancient Red Dragon,24.0,546,30,10,29,18,15,23,Gargantuan,dragon
+Ancient Silver Dragon,23.0,487,30,10,29,18,15,23,Gargantuan,dragon
+Ancient White Dragon,20.0,333,26,10,26,10,13,14,Gargantuan,dragon
+Androsphinx,17.0,199,22,10,20,16,18,23,Large,monstrosity
+Animated Armor,1.0,33,14,11,13,1,3,1,Medium,construct
+Ankheg,2.0,39,17,11,13,1,13,6,Large,monstrosity
+Ape,0.5,19,16,14,14,6,12,7,Medium,beast
+Archmage,12.0,99,10,14,12,20,15,16,Medium,humanoid
+Assassin,8.0,78,11,16,14,13,11,10,Medium,humanoid
+Awakened Shrub,0.0,10,3,8,11,10,10,6,Small,plant
+Awakened Tree,2.0,59,19,6,15,10,10,7,Huge,plant
+Axe Beak,0.25,19,14,12,12,2,10,5,Large,beast
+Azer,2.0,39,17,12,15,12,13,10,Medium,elemental
+Baboon,0.0,3,8,14,11,4,12,6,Small,beast
+Badger,0.0,3,4,11,12,2,12,5,Tiny,beast
+Balor,19.0,262,26,15,22,20,16,22,Huge,fiend
+Bandit,0.125,11,11,12,12,10,10,10,Medium,humanoid
+Bandit Captain,2.0,65,15,16,14,14,11,14,Medium,humanoid
+Barbed Devil,5.0,110,16,17,18,12,14,14,Medium,fiend
+Basilisk,3.0,52,16,8,15,2,8,7,Medium,monstrosity
+Bat,0.0,1,2,15,8,2,12,4,Tiny,beast
+Bearded Devil,3.0,52,16,15,15,9,11,11,Medium,fiend
+Behir,11.0,168,23,16,18,7,14,12,Huge,monstrosity
+Berserker,2.0,67,16,12,17,9,11,9,Medium,humanoid
+Black Bear,0.5,19,15,10,14,2,12,7,Medium,beast
+Black Dragon Wyrmling,2.0,33,15,14,13,10,11,13,Medium,dragon
+Black Pudding,4.0,85,16,5,16,1,6,1,Large,ooze
+Blink Dog,0.25,22,12,17,12,10,13,11,Medium,fey
+Blood Hawk,0.125,7,6,14,10,3,14,5,Small,beast
+Blue Dragon Wyrmling,3.0,52,17,10,15,12,11,15,Medium,dragon
+Boar,0.25,11,13,11,12,2,9,5,Medium,beast
+Bone Devil,9.0,142,18,16,18,13,14,16,Large,fiend
+Brass Dragon Wyrmling,1.0,16,15,10,13,10,11,13,Medium,dragon
+Bronze Dragon Wyrmling,2.0,32,17,10,15,12,11,15,Medium,dragon
+Brown Bear,1.0,34,19,10,16,2,13,7,Large,beast
+Bugbear,1.0,27,15,14,13,8,11,9,Medium,humanoid
+Bulette,5.0,94,19,11,21,2,10,5,Large,monstrosity
+Camel,0.125,15,16,8,14,2,8,5,Large,beast
+Cat,0.0,2,3,15,10,3,12,7,Tiny,beast
+Centaur,2.0,45,18,14,14,9,13,11,Large,monstrosity
+Chain Devil,8.0,85,18,15,18,11,12,14,Medium,fiend
+Chimera,6.0,114,19,11,19,3,14,10,Large,monstrosity
+Chuul,4.0,93,19,10,16,5,11,5,Large,aberration
+Clay Golem,9.0,133,20,9,18,3,8,1,Large,construct
+Cloaker,8.0,78,17,15,12,13,12,14,Large,aberration
+Cloud Giant,9.0,200,27,10,22,12,16,16,Huge,giant
+Cockatrice,0.5,27,6,12,12,2,13,5,Small,monstrosity
+Commoner,0.0,4,10,10,10,10,10,10,Medium,humanoid
+Constrictor Snake,0.25,13,15,14,12,1,10,3,Large,beast
+Copper Dragon Wyrmling,1.0,22,15,12,13,14,11,13,Medium,dragon
+Couatl,4.0,97,16,20,17,18,20,18,Medium,celestial
+Crab,0.0,2,2,11,10,1,8,2,Tiny,beast
+Crocodile,0.5,19,15,10,13,2,10,5,Large,beast
+Cult Fanatic,2.0,22,11,14,12,10,13,14,Medium,humanoid
+Cultist,0.125,9,11,12,10,10,11,10,Medium,humanoid
+Darkmantle,0.5,22,16,12,13,2,10,5,Small,monstrosity
+Death Dog,1.0,39,15,14,14,3,13,6,Medium,monstrosity
+Deep Gnome (Svirfneblin),0.5,16,15,14,14,12,10,9,Small,humanoid
+Deer,0.0,4,11,16,11,2,14,5,Medium,beast
+Deva,10.0,136,18,18,18,17,20,20,Medium,celestial
+Dire Wolf,1.0,37,17,15,15,3,12,7,Large,beast
+Djinni,11.0,161,21,15,22,15,16,20,Large,elemental
+Doppelganger,3.0,52,11,18,14,11,12,14,Medium,monstrosity
+Draft Horse,0.25,19,18,10,12,2,11,7,Large,beast
+Dragon Turtle,17.0,341,25,10,20,10,12,12,Gargantuan,dragon
+Dretch,0.25,18,11,11,12,5,8,3,Small,fiend
+Drider,6.0,123,16,16,18,13,14,12,Large,monstrosity
+Drow,0.25,13,10,14,10,11,11,12,Medium,humanoid
+Druid,2.0,27,10,12,13,12,15,11,Medium,humanoid
+Dryad,1.0,22,10,12,11,14,15,18,Medium,fey
+Duergar,1.0,26,14,11,14,11,10,9,Medium,humanoid
+Dust Mephit,0.5,17,5,14,10,9,11,10,Small,elemental
+Eagle,0.0,3,6,15,10,2,14,7,Small,beast
+Earth Elemental,5.0,126,20,8,20,5,10,5,Large,elemental
+Efreeti,11.0,200,22,12,24,16,15,16,Large,elemental
+Elephant,4.0,76,22,9,17,3,11,6,Huge,beast
+Elk,0.25,13,16,10,12,2,10,6,Large,beast
+Erinyes,12.0,153,18,16,18,14,14,18,Medium,fiend
+Ettercap,2.0,44,14,15,13,7,12,8,Medium,monstrosity
+Ettin,4.0,85,21,8,17,6,10,8,Large,giant
+Fire Elemental,5.0,102,10,17,16,6,10,7,Large,elemental
+Fire Giant,9.0,162,25,9,23,10,14,13,Huge,giant
+Flesh Golem,5.0,93,19,9,18,6,10,5,Medium,construct
+Flying Snake,0.125,5,4,18,11,2,12,5,Tiny,beast
+Flying Sword,0.25,17,12,15,11,1,5,1,Small,construct
+Frog,0.0,1,1,13,8,1,8,3,Tiny,beast
+Frost Giant,8.0,138,23,9,21,9,10,12,Huge,giant
+Gargoyle,2.0,52,15,11,16,6,11,7,Medium,elemental
+Gelatinous Cube,2.0,84,14,3,20,1,6,1,Large,ooze
+Ghast,2.0,36,16,17,10,11,10,8,Medium,undead
+Ghost,4.0,45,7,13,10,10,12,17,Medium,undead
+Ghoul,1.0,22,13,15,10,7,10,6,Medium,undead
+Giant Ape,7.0,157,23,14,18,7,12,7,Huge,beast
+Giant Badger,0.25,13,13,10,15,2,12,5,Medium,beast
+Giant Bat,0.25,22,15,16,11,2,12,6,Large,beast
+Giant Boar,2.0,42,17,10,16,2,7,5,Large,beast
+Giant Centipede,0.25,4,5,14,12,1,7,3,Small,beast
+Giant Constrictor Snake,2.0,60,19,14,12,1,10,3,Huge,beast
+Giant Crab,0.125,13,13,15,11,1,9,3,Medium,beast
+Giant Crocodile,5.0,85,21,9,17,2,10,7,Huge,beast
+Giant Eagle,1.0,26,16,17,13,8,14,10,Large,beast
+Giant Elk,2.0,42,19,16,14,7,14,10,Huge,beast
+Giant Fire Beetle,0.0,4,8,10,12,1,7,3,Small,beast
+Giant Frog,0.25,18,12,13,11,2,10,3,Medium,beast
+Giant Goat,0.5,19,17,11,12,3,12,6,Large,beast
+Giant Hyena,1.0,45,16,14,14,2,12,7,Large,beast
+Giant Lizard,0.25,19,15,12,13,2,10,5,Large,beast
+Giant Octopus,1.0,52,17,13,13,4,10,4,Large,beast
+Giant Owl,0.25,19,13,15,12,8,13,10,Large,beast
+Giant Poisonous Snake,0.25,11,10,18,13,2,10,3,Medium,beast
+Giant Rat,0.125,7,7,15,11,2,10,4,Small,beast
+Giant Rat (Diseased),0.125,7,7,15,11,2,10,4,Small,beast
+Giant Scorpion,3.0,52,15,13,15,1,9,3,Large,beast
+Giant Sea Horse,0.5,16,12,15,11,2,12,5,Large,beast
+Giant Shark,5.0,126,23,11,21,1,10,5,Huge,beast
+Giant Spider,1.0,26,14,16,12,2,11,4,Large,beast
+Giant Toad,1.0,39,15,13,13,2,10,3,Large,beast
+Giant Vulture,1.0,22,15,10,15,6,12,7,Large,beast
+Giant Wasp,0.5,13,10,14,10,1,10,3,Medium,beast
+Giant Weasel,0.125,9,11,16,10,4,12,5,Medium,beast
+Giant Wolf Spider,0.25,11,12,16,13,3,12,4,Medium,beast
+Gibbering Mouther,2.0,67,10,8,16,3,10,6,Medium,aberration
+Glabrezu,9.0,157,20,15,21,19,17,16,Large,fiend
+Gladiator,5.0,112,18,15,16,10,12,15,Medium,humanoid
+Gnoll,0.5,22,14,12,11,6,10,7,Medium,humanoid
+Goat,0.0,4,12,10,11,2,10,5,Medium,beast
+Goblin,0.25,7,8,14,10,10,8,8,Small,humanoid
+Gold Dragon Wyrmling,3.0,60,19,14,17,14,11,16,Medium,dragon
+Gorgon,5.0,114,20,11,18,2,12,7,Large,monstrosity
+Gray Ooze,0.5,22,12,6,16,1,6,2,Medium,ooze
+Green Dragon Wyrmling,2.0,38,15,12,13,14,11,13,Medium,dragon
+Green Hag,3.0,82,18,12,16,13,14,14,Medium,fey
+Grick,2.0,27,14,14,11,3,14,5,Medium,monstrosity
+Griffon,2.0,59,18,15,16,2,13,8,Large,monstrosity
+Grimlock,0.25,11,16,12,12,9,8,6,Medium,humanoid
+Guard,0.125,11,13,12,12,10,11,10,Medium,humanoid
+Guardian Naga,10.0,127,19,18,16,16,19,18,Large,monstrosity
+Gynosphinx,11.0,136,18,15,16,18,18,18,Large,monstrosity
+Half-Red Dragon Veteran,5.0,65,16,13,14,10,11,10,Medium,humanoid
+Harpy,1.0,38,12,13,12,7,10,13,Medium,monstrosity
+Hawk,0.0,1,5,16,8,2,14,6,Tiny,beast
+Hell Hound,3.0,45,17,12,14,6,13,6,Medium,fiend
+Hezrou,8.0,136,19,17,20,5,12,13,Large,fiend
+Hill Giant,5.0,105,21,8,19,5,9,6,Huge,giant
+Hippogriff,1.0,19,17,13,13,2,12,8,Large,monstrosity
+Hobgoblin,0.5,11,13,12,12,10,10,9,Medium,humanoid
+Homunculus,0.0,5,4,15,11,10,10,7,Tiny,construct
+Horned Devil,11.0,178,22,17,21,12,16,17,Large,fiend
+Hunter Shark,2.0,45,18,13,15,1,10,4,Large,beast
+Hydra,8.0,172,20,12,20,2,10,7,Huge,monstrosity
+Hyena,0.0,5,11,13,12,2,12,5,Medium,beast
+Ice Devil,14.0,180,21,14,18,18,15,18,Large,fiend
+Ice Mephit,0.5,21,7,13,10,9,11,12,Small,elemental
+Imp,1.0,10,6,17,13,11,12,14,Tiny,fiend
+Invisible Stalker,6.0,104,16,19,14,10,15,11,Medium,elemental
+Iron Golem,16.0,210,24,9,20,3,11,1,Large,construct
+Jackal,0.0,3,8,15,11,3,12,6,Small,beast
+Killer Whale,3.0,90,19,10,13,3,12,7,Huge,beast
+Knight,3.0,52,16,11,14,11,11,15,Medium,humanoid
+Kobold,0.125,5,7,15,9,8,7,8,Small,humanoid
+Kraken,23.0,472,30,11,25,22,18,20,Gargantuan,monstrosity
+Lamia,4.0,97,16,13,15,14,15,16,Large,monstrosity
+Lemure,0.0,13,10,5,11,1,11,3,Medium,fiend
+Lich,21.0,135,11,16,16,20,14,16,Medium,undead
+Lion,1.0,26,17,15,13,3,12,8,Large,beast
+Lizard,0.0,2,2,11,10,1,8,3,Tiny,beast
+Lizardfolk,0.5,22,15,10,13,7,12,7,Medium,humanoid
+Mage,6.0,40,9,14,11,17,12,11,Medium,humanoid
+Magma Mephit,0.5,22,8,12,12,7,10,10,Small,elemental
+Magmin,0.5,9,7,15,12,8,11,10,Small,elemental
+Mammoth,6.0,126,24,9,21,3,11,6,Huge,beast
+Manticore,3.0,68,17,16,17,7,12,8,Large,monstrosity
+Marilith,16.0,189,18,20,20,18,16,20,Large,fiend
+Mastiff,0.125,5,13,14,12,3,12,7,Medium,beast
+Medusa,6.0,127,10,15,16,12,13,15,Medium,monstrosity
+Merfolk,0.125,11,10,13,12,11,11,12,Medium,humanoid
+Merrow,2.0,45,18,10,15,8,10,9,Large,monstrosity
+Mimic,2.0,58,17,12,15,5,13,8,Medium,monstrosity
+Minotaur,3.0,76,18,11,16,6,16,9,Large,monstrosity
+Minotaur Skeleton,2.0,67,18,11,15,6,8,5,Large,undead
+Mule,0.125,11,14,10,13,2,10,5,Medium,beast
+Mummy,3.0,58,16,8,15,6,10,12,Medium,undead
+Mummy Lord,15.0,97,18,10,17,11,18,16,Medium,undead
+Nalfeshnee,13.0,184,21,10,22,19,12,15,Large,fiend
+Night Hag,5.0,112,18,15,16,16,14,16,Medium,fiend
+Nightmare,3.0,68,18,15,16,10,13,15,Large,fiend
+Noble,0.125,9,11,12,11,12,14,16,Medium,humanoid
+Ochre Jelly,2.0,45,15,6,14,2,6,1,Large,ooze
+Octopus,0.0,3,4,15,11,3,10,4,Small,beast
+Ogre,2.0,59,19,8,16,5,7,7,Large,giant
+Ogre Zombie,2.0,85,19,6,18,3,6,5,Large,undead
+Oni,7.0,110,19,11,16,14,12,15,Large,giant
+Orc,0.5,15,16,12,16,7,11,10,Medium,humanoid
+Otyugh,5.0,114,16,11,19,6,13,6,Large,aberration
+Owl,0.0,1,3,13,8,2,12,7,Tiny,beast
+Owlbear,3.0,59,20,12,17,3,12,7,Large,monstrosity
+Panther,0.25,13,14,15,10,3,14,7,Medium,beast
+Pegasus,2.0,59,18,15,16,10,15,13,Large,celestial
+Phase Spider,3.0,32,15,15,12,6,10,6,Large,monstrosity
+Pit Fiend,20.0,300,26,14,24,22,18,24,Large,fiend
+Planetar,16.0,200,24,20,24,19,22,25,Large,celestial
+Plesiosaurus,2.0,68,18,15,16,2,12,5,Large,beast
+Poisonous Snake,0.125,2,2,16,11,1,10,3,Tiny,beast
+Polar Bear,2.0,42,20,10,16,2,13,7,Large,beast
+Pony,0.125,11,15,10,13,2,11,7,Medium,beast
+Priest,2.0,27,10,10,12,13,16,13,Medium,humanoid
+Pseudodragon,0.25,7,6,15,13,10,12,10,Tiny,dragon
+Purple Worm,15.0,247,28,7,22,1,8,4,Gargantuan,monstrosity
+Quasit,1.0,7,5,17,10,7,10,10,Tiny,fiend
+Quipper,0.0,1,2,16,9,1,7,2,Tiny,beast
+Rakshasa,13.0,110,14,17,18,13,16,20,Medium,fiend
+Rat,0.0,1,2,11,9,2,10,4,Tiny,beast
+Raven,0.0,1,2,14,8,2,12,6,Tiny,beast
+Red Dragon Wyrmling,4.0,75,19,10,17,12,11,15,Medium,dragon
+Reef Shark,0.5,22,14,13,13,1,10,4,Medium,beast
+Remorhaz,11.0,195,24,13,21,4,10,5,Huge,monstrosity
+Rhinoceros,2.0,45,21,8,15,2,12,6,Large,beast
+Riding Horse,0.25,13,16,10,12,2,11,7,Large,beast
+Roc,11.0,248,28,10,20,3,10,9,Gargantuan,monstrosity
+Roper,5.0,93,18,8,17,7,16,6,Large,monstrosity
+Rug of Smothering,2.0,33,17,14,10,1,3,1,Large,construct
+Rust Monster,0.5,27,13,12,13,2,13,6,Medium,monstrosity
+Saber-Toothed Tiger,2.0,52,18,14,15,3,12,8,Large,beast
+Sahuagin,0.5,22,13,11,12,12,13,9,Medium,humanoid
+Salamander,5.0,90,18,14,15,11,10,12,Large,elemental
+Satyr,0.5,31,12,16,11,12,10,14,Medium,fey
+Scorpion,0.0,1,2,11,8,1,8,2,Tiny,beast
+Scout,0.5,16,11,14,12,11,13,11,Medium,humanoid
+Sea Hag,2.0,52,16,13,16,12,12,13,Medium,fey
+Sea Horse,0.0,1,1,12,8,1,10,2,Tiny,beast
+Shadow,0.5,16,6,14,13,6,10,8,Medium,undead
+Shambling Mound,5.0,136,18,8,16,5,10,5,Large,plant
+Shield Guardian,7.0,142,18,8,18,7,10,3,Large,construct
+Shrieker,0.0,13,1,1,10,1,3,1,Medium,plant
+Silver Dragon Wyrmling,2.0,45,19,10,17,12,11,15,Medium,dragon
+Skeleton,0.25,13,10,14,15,6,8,5,Medium,undead
+Solar,21.0,243,26,22,26,25,25,30,Large,celestial
+Specter,1.0,22,1,14,11,10,10,11,Medium,undead
+Spider,0.0,1,2,14,8,1,10,2,Tiny,beast
+Spirit Naga,8.0,75,18,17,14,16,15,16,Large,monstrosity
+Sprite,0.25,2,3,18,10,14,13,11,Tiny,fey
+Spy,1.0,27,10,15,10,12,14,16,Medium,humanoid
+Steam Mephit,0.25,21,5,11,10,11,10,12,Small,elemental
+Stirge,0.125,2,4,16,11,2,8,6,Tiny,beast
+Stone Giant,7.0,126,23,15,20,10,12,9,Huge,giant
+Stone Golem,10.0,178,22,9,20,3,11,1,Large,construct
+Storm Giant,13.0,230,29,14,20,16,18,18,Huge,giant
+Succubus/Incubus,4.0,66,8,17,13,15,12,20,Medium,fiend
+Swarm of Bats,0.25,22,5,15,10,2,12,4,Medium,swarm of Tiny beasts
+Swarm of Beetles,0.5,22,3,13,10,1,7,1,Medium,swarm of Tiny beasts
+Swarm of Centipedes,0.5,22,3,13,10,1,7,1,Medium,swarm of Tiny beasts
+Swarm of Insects,0.5,22,3,13,10,1,7,1,Medium,swarm of Tiny beasts
+Swarm of Poisonous Snakes,2.0,36,8,18,11,1,10,3,Medium,swarm of Tiny beasts
+Swarm of Quippers,1.0,28,13,16,9,1,7,2,Medium,swarm of Tiny beasts
+Swarm of Rats,0.25,24,9,11,9,2,10,3,Medium,swarm of Tiny beasts
+Swarm of Ravens,0.25,24,6,14,8,3,12,6,Medium,swarm of Tiny beasts
+Swarm of Spiders,0.5,22,3,13,10,1,7,1,Medium,swarm of Tiny beasts
+Swarm of Wasps,0.5,22,3,13,10,1,7,1,Medium,swarm of Tiny beasts
+Tarrasque,30.0,676,30,11,30,3,11,11,Gargantuan,monstrosity
+Thug,0.5,32,15,11,14,10,10,11,Medium,humanoid
+Tiger,1.0,37,17,15,14,3,12,8,Large,beast
+Treant,9.0,138,23,8,21,12,16,12,Huge,plant
+Tribal Warrior,0.125,11,13,11,12,8,11,8,Medium,humanoid
+Triceratops,5.0,95,22,9,17,2,11,5,Huge,beast
+Troll,5.0,84,18,13,20,7,9,7,Large,giant
+Tyrannosaurus Rex,8.0,136,25,10,19,2,12,9,Huge,beast
+Unicorn,5.0,67,18,14,15,11,17,16,Large,celestial
+"Vampire, Bat Form",13.0,144,18,18,18,17,15,18,Medium,undead
+"Vampire, Mist Form",13.0,144,18,18,18,17,15,18,Medium,undead
+Vampire Spawn,5.0,82,16,16,16,11,10,12,Medium,undead
+"Vampire, Vampire Form",13.0,144,18,18,18,17,15,18,Medium,undead
+Veteran,3.0,58,16,13,14,10,11,10,Medium,humanoid
+Violet Fungus,0.25,18,3,1,10,1,3,1,Medium,plant
+Vrock,6.0,104,17,15,18,8,13,8,Large,fiend
+Vulture,0.0,5,7,10,13,2,12,4,Medium,beast
+Warhorse,0.5,19,18,12,13,2,12,7,Large,beast
+Warhorse Skeleton,0.5,22,18,12,15,2,8,5,Large,undead
+Water Elemental,5.0,114,18,14,18,5,10,8,Large,elemental
+Weasel,0.0,1,3,16,8,2,12,3,Tiny,beast
+"Werebear, Bear Form",5.0,135,19,10,17,11,12,12,Medium,humanoid
+"Werebear, Human Form",5.0,135,19,10,17,11,12,12,Medium,humanoid
+"Werebear, Hybrid Form",5.0,135,19,10,17,11,12,12,Medium,humanoid
+"Wereboar, Boar Form",4.0,78,17,10,15,10,11,8,Medium,humanoid
+"Wereboar, Human Form",4.0,78,17,10,15,10,11,8,Medium,humanoid
+"Wereboar, Hybrid Form",4.0,78,17,10,15,10,11,8,Medium,humanoid
+"Wererat, Human Form",2.0,33,10,15,12,11,10,8,Medium,humanoid
+"Wererat, Hybrid Form",2.0,33,10,15,12,11,10,8,Medium,humanoid
+"Wererat, Rat Form",2.0,33,10,15,12,11,10,8,Medium,humanoid
+"Weretiger, Human Form",4.0,120,17,15,16,10,13,11,Medium,humanoid
+"Weretiger, Hybrid Form",4.0,120,17,15,16,10,13,11,Medium,humanoid
+"Weretiger, Tiger Form",4.0,120,17,15,16,10,13,11,Medium,humanoid
+"Werewolf, Human Form",3.0,58,15,13,14,10,11,10,Medium,humanoid
+"Werewolf, Hybrid Form",3.0,58,15,13,14,10,11,10,Medium,humanoid
+"Werewolf, Wolf Form",3.0,58,15,13,14,10,11,10,Medium,humanoid
+White Dragon Wyrmling,2.0,32,14,10,14,5,10,11,Medium,dragon
+Wight,3.0,45,15,14,16,10,13,15,Medium,undead
+Will-o'-Wisp,2.0,22,1,28,10,13,14,11,Tiny,undead
+Winter Wolf,3.0,75,18,13,14,7,12,8,Large,monstrosity
+Wolf,0.25,11,12,15,12,3,12,6,Medium,beast
+Worg,0.5,26,16,13,13,7,11,8,Large,monstrosity
+Wraith,5.0,67,6,16,16,12,14,15,Medium,undead
+Wyvern,6.0,110,19,10,16,5,12,6,Large,dragon
+Xorn,5.0,73,17,10,22,11,10,11,Medium,elemental
+Young Black Dragon,7.0,127,19,14,17,12,11,15,Large,dragon
+Young Blue Dragon,9.0,152,21,10,19,14,13,17,Large,dragon
+Young Brass Dragon,6.0,110,19,10,17,12,11,15,Large,dragon
+Young Bronze Dragon,8.0,142,21,10,19,14,13,17,Large,dragon
+Young Copper Dragon,7.0,119,19,12,17,16,13,15,Large,dragon
+Young Gold Dragon,10.0,178,23,14,21,16,13,20,Large,dragon
+Young Green Dragon,8.0,136,19,12,17,16,13,15,Large,dragon
+Young Red Dragon,10.0,178,23,10,21,14,11,19,Large,dragon
+Young Silver Dragon,9.0,168,23,10,21,14,11,19,Large,dragon
+Young White Dragon,6.0,133,18,10,18,6,11,12,Large,dragon
+Zombie,0.25,22,13,6,16,3,6,5,Medium,undead
